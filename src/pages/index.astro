@@ -1,17 +1,39 @@
 ---
-
+import Layout from "../layouts/Layout.astro";
+import "../pages/index.css";
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<Layout>
+	<main>
+		<section id="inicio">
+			<h2>Bienvenido</h2>
+			<p>Disfruta de la mejor comida casera de la ciudad.</p>
+			<button id="saludoBtn">Haz clic aquí</button>
+		</section>
+
+		<section id="menu">
+			<h2>Nuestro Menú</h2>
+
+			<div class="plato">
+				<h3>Paella</h3>
+				<p>Arroz con mariscos y verduras.</p>
+			</div>
+
+			<div class="plato">
+				<h3>Tortilla Española</h3>
+				<p>Patata, huevo y cebolla.</p>
+			</div>
+
+			<div class="plato">
+				<h3>Flan Casero</h3>
+				<p>Postre tradicional.</p>
+			</div>
+		</section>
+
+		<section id="contacto">
+			<h2>Contacto</h2>
+			<p>📍 Calle Principal 123</p>
+			<p>📞 600 123 456</p>
+		</section>
+	</main>
+</Layout>
