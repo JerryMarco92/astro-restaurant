@@ -1,5 +1,5 @@
 ---
-import Layout from "../layouts/Layout.astro";
+import LayoutSoloMenu from "../layouts/Layout-soloMenu.astro";
 ---
 
 <style>
@@ -7,13 +7,60 @@ import Layout from "../layouts/Layout.astro";
         display: block;
         margin-top: 10px;
         font-weight: bold;
-        color:  var(--color-bg);
+        color: var(--color-bg);
+    }
+    .carousel-control-next, .carousel-control-prev {
+        top: -18px;
+        width: 4%;
+        height: 270px;
     }
 </style>
 
-<Layout title="Carta del Sabor Casero">
+<LayoutSoloMenu title="Carta del Sabor Casero">
     <main>
         <h2>Nuestro Menú</h2>
+
+        <!--quiero meter un pequeño slider -->
+
+    <div id="menuCarousel" class="carousel slide" data-bs-ride="carousel" style="max-width: 700px; margin: 20px auto;">
+
+    <div class="carousel-inner" style="height: 300px; border-radius: 12px; overflow: hidden;">
+
+        <div class="carousel-item active">
+        <img src="https://picsum.photos/800/300?random=1"
+            class="d-block w-100 h-110"
+            style="object-fit: cover;"
+            alt="Imagen 1">
+        </div>
+
+        <div class="carousel-item">
+        <img src="https://picsum.photos/800/300?random=2"
+            class="d-block w-100 h-110"
+            style="object-fit: cover;"
+            alt="Imagen 2">
+        </div>
+
+        <div class="carousel-item">
+        <img src="https://picsum.photos/800/300?random=3"
+            class="d-block w-100 h-110"
+            style="object-fit: cover;"
+            alt="Imagen 3">
+        </div>
+
+    </div>
+
+    <!-- controles -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#menuCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+    </button>
+
+    <button class="carousel-control-next" type="button" data-bs-target="#menuCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+    </button>
+
+    </div>
+
+        <!--fin carousel -->
 
         <section>
             <h3>Entrantes</h3>
@@ -63,4 +110,4 @@ import Layout from "../layouts/Layout.astro";
             </div>
         </section>
     </main>
-</Layout>
+</LayoutSoloMenu>
