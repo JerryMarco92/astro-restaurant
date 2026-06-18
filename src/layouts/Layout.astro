@@ -4,6 +4,9 @@ import Footer from "../components/Footer.astro";
 
 import "../styles/variables.css";
 import "../styles/global.css";
+
+const { title } = Astro.props;
+console.log(Astro.props);
 ---
 
 <html lang="es">
@@ -13,7 +16,7 @@ import "../styles/global.css";
 
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-        <title>Restaurante Sabor Casero</title>
+        <title> {title} </title>
     </head>
     <body>
         <Header />
